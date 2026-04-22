@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Facebook Style Layout</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo" aria-label="Facebook Logo" role="img">
+        <a href="index1.html"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input
+          type="text"
+          placeholder="Search Facebook"
+          aria-label="Search Facebook"
+        />
+      </div>
+    </div>
+    <div class="nav-center" role="navigation" aria-label="Main navigation">
+      <div class="nav-icon active" tabindex="0" aria-current="page" aria-label="Home">
+  <!-- Solid Home Icon -->
+  <i class="fa-solid fa-house"></i>
+</div>
+      <div class="nav-icon" tabindex="0" aria-label="Friends">
+        <i class="fa-solid fa-user-group"></i>
+      </div>
+      <div class="nav-icon" tabindex="0" aria-label="Videos">
+        <i class="fa-regular fa-circle-play"></i>
+      </div>
+      <div class="nav-icon" tabindex="0" aria-label="Marketplace">
+        <i class="fa-solid fa-store"></i>
+      </div>
+    </div>
+    <div class="nav-right">
+      <button class="find-btn" aria-label="Find friends">Find friends</button>
+      <div class="right-icon" tabindex="0" aria-label="Menu">
+        <i class="fa-solid fa-table-cells"></i>
+      </div>
+      <div class="right-icon" tabindex="0" aria-label="Messenger">
+        <i class="fa-brands fa-facebook-messenger"></i>
+      </div>
+      <div class="right-icon notification" tabindex="0" aria-label="Notifications">
+        <i class="fa-solid fa-bell"></i>
+        <span class="badge" aria-label="3 new notifications">3</span>
+      </div>
+      <div class="right-icon profile" tabindex="0" aria-label="User profile">
+        <img src="/image/my profail.jpg" alt="User profile picture" />
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar-left">
+      <ul class="sidebar-list">
+        <li><img src="/image/my profail.jpg" alt="Profile" /> Muhammad Hassan Ali</li>
+        <li><img src="/image/meta.png" alt="Meta" /> Meta AI</li>
+        <li><img src="/image/memories.png" alt="Memories" /> Memories</li>
+        <li><img src="/image/frindes.png" alt="Friends" /> Friends</li>
+        <li><img src="/image/Group.png" alt="Groups" /> Groups</li>
+        <li><img src="/image/markte.png" alt="Marketplace" /> Marketplace</li>
+        <li><img src="/image/feeds.png" alt="Feeds" /> Feeds</li>
+        <li><img src="/image/saved.jpeg" alt="Saved" /> Saved</li>
+      </ul>
+    </aside>
+
+    <!-- CENTER FEED -->
+    <section class="feed">
+      <div class="feed-search">
+        <img src="/image/my profail.jpg" alt="User" />
+        <input type="text" placeholder="Search facebook" />
+        <div class="feed-icons">
+          <i class="fa-solid fa-video red"></i>
+          <i class="fa-solid fa-images green"></i>
+          <i class="fa-regular fa-face-smile yellow"></i>
+        </div>
+      </div>
+
+      <div class="stories">
+        <div class="story">
+          <img class="bg" src="https://picsum.photos/200/300?1" alt="Ali" />
+          <div class="profile"><img src="https://picsum.photos/40?1" alt="Ali" /></div>
+          <p class="name">Ali</p>
+        </div>
+        <div class="story">
+          <img class="bg" src="https://picsum.photos/200/300?2" alt="Ahmed" />
+          <div class="profile"><img src="https://picsum.photos/40?2" alt="Ahmed" /></div>
+          <p class="name">Ahmed</p>
+        </div>
+        <div class="story">
+          <img class="bg" src="https://picsum.photos/200/300?3" alt="Hammad" />
+          <div class="profile"><img src="https://picsum.photos/40?3" alt="Hammad" /></div>
+          <p class="name">Hammad</p>
+        </div>
+      </div>
+
+      <div class="posts">
+        <article class="post">
+          <div class="post-header">
+            <img src="/image/13.jpg" alt="Hammad Shah" />
+            <strong>Memes World</strong>
+          </div>
+          <img src="/image/13.jpg" alt="Post image" class="post-img" />
+          <div class="post-header">
+            <img src="/image/15.jpg" alt="Hammad Shah" />
+            <strong>Memes World</strong>
+          </div>
+          <img src="/image/15.jpg" alt="Post image" class="post-img" />
+          <div class="post-header">
+            <img src="/image/11.jpg" alt="Hammad Shah" />
+            <strong>Memes World</strong>
+          </div>
+          <img src="/image/11.jpg" alt="Post image" class="post-img" />
+          <div class="post-actions">
+            <i class="fa-regular fa-face-grin-squint fun"></i>
+            <i class="fa-regular fa-thumbs-up like"></i>
+            <i class="fa-regular fa-comment-dots"></i>
+            <i class="fa-solid fa-share"></i>
+          </div>
+        </article>
+
+        <!-- You can add more posts like above -->
+      </div>
+    </section>
+
+    <!-- RIGHT CONTACTS -->
+    <aside class="sidebar-right">
+      <header>
+        <h2>Contact</h2>
+        <div class="contact-icons">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <i class="fa-solid fa-ellipsis"></i>
+        </div>
+      </header>
+
+      <ul class="contacts-list">
+        <li><img src="/image/11.jpg" alt="Hammad Shah" /> Hammad Shah</li>
+        <li><img src="/image/12.jpg" alt="Saif" /> Saif</li>
+        <li><img src="/image/15.jpg" alt="Mahad" /> Mahad</li>
+        <li><img src="/image/13.jpg" alt="Rehan" /> Rehan</li>
+        <li><img src="/image/14.jpg" alt="Saboor" /> Saboor</li>
+        <li><img src="/image/17.jpg" alt="Sami" /> Sami</li>
+        <li><img src="/image/16.jpg" alt="Luqman" /> Luqman</li>
+      </ul>
+    </aside>
+  </main>
+</body>
+</html>
